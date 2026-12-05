@@ -4,9 +4,10 @@
     `define A_BITS 10
     `define D_BITS 32
     `define MEMSIZE (1<<`A_BITS)
-
+    `define INSTRUCTION_LENGHT 16
     // registers
     `define REGISTER_COUNT 4'd8
+    `define REG_OPCODE_LENGHT 3
     `define R0 3'd0
     `define R1 3'd1
     `define R2 3'd2
